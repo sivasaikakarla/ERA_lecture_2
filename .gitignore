@@ -10,3 +10,4 @@ wheels/
 .venv
 py_env
 *.ipynb
+.gitignore
